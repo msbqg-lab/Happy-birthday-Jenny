@@ -30,16 +30,13 @@
       overflow: hidden;
     }
 
-    /* Reproductor de video a pantalla completa */
     video {
       width: 100%; height: 100%;
       object-fit: cover;
       display: block;
     }
 
-    /* =========================================
-       PORTADA INICIAL: BLANCO PERLADO & ROSA
-       ========================================= */
+    /* PORTADA INICIAL: BLANCO PERLADO & ROSA */
     #intro-overlay {
       position: absolute; inset: 0;
       background: radial-gradient(circle at top, #ffffff 0%, #fdf2f5 55%, #f6dce3 100%);
@@ -47,86 +44,50 @@
       z-index: 20; transition: opacity 0.8s ease;
       text-align: center; padding: 32px 26px;
     }
-
-    /* Marco doble fino en Oro Rosado */
     #intro-overlay::before {
-      content: '';
-      position: absolute; inset: 16px;
-      border: 1.5px solid #d49a9e;
-      pointer-events: none;
+      content: ''; position: absolute; inset: 16px;
+      border: 1.5px solid #d49a9e; pointer-events: none;
     }
     #intro-overlay::after {
-      content: '';
-      position: absolute; inset: 22px;
-      border: 1px solid rgba(212, 154, 158, 0.5);
-      pointer-events: none;
+      content: ''; position: absolute; inset: 22px;
+      border: 1px solid rgba(212, 154, 158, 0.5); pointer-events: none;
     }
 
     .intro-tag {
-      font-family: 'Montserrat', sans-serif;
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 2.5px;
-      text-transform: uppercase;
-      color: #a65e68;
-      margin-bottom: 10px;
+      font-family: 'Montserrat', sans-serif; font-size: 0.78rem; font-weight: 600;
+      letter-spacing: 2.5px; text-transform: uppercase; color: #a65e68; margin-bottom: 10px;
     }
-
     .intro-50 {
-      font-family: 'Cinzel Decorative', serif;
-      font-size: 5rem;
+      font-family: 'Cinzel Decorative', serif; font-size: 5rem;
       background: linear-gradient(180deg, #e5a9b1 0%, #b76e79 55%, #8c4853 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      line-height: 1;
-      margin-bottom: 6px;
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      line-height: 1; margin-bottom: 6px;
       filter: drop-shadow(0 3px 8px rgba(183, 110, 121, 0.25));
     }
-
     .intro-divider {
-      width: 110px;
-      height: 1.5px;
+      width: 110px; height: 1.5px;
       background: linear-gradient(90deg, transparent, #c9868f, transparent);
       margin: 8px 0 14px;
     }
-
     .intro-name {
-      font-family: 'Great Vibes', cursive;
-      font-size: 2.7rem;
-      color: #7d3c47;
-      margin-bottom: 16px;
-      line-height: 1.15;
+      font-family: 'Great Vibes', cursive; font-size: 2.7rem;
+      color: #7d3c47; margin-bottom: 16px; line-height: 1.15;
     }
-
     #intro-overlay p {
-      font-family: 'Montserrat', sans-serif;
-      color: #8f636a;
-      font-size: 0.86rem;
-      max-width: 270px;
-      line-height: 1.5;
-      margin-bottom: 34px;
+      font-family: 'Montserrat', sans-serif; color: #8f636a;
+      font-size: 0.86rem; max-width: 270px; line-height: 1.5; margin-bottom: 34px;
     }
-
     #btn-start {
-      font-family: 'Cinzel', serif;
-      padding: 15px 38px;
-      font-size: 0.92rem;
-      font-weight: 700;
-      letter-spacing: 1.8px;
-      color: #ffffff;
+      font-family: 'Cinzel', serif; padding: 15px 38px; font-size: 0.92rem; font-weight: 700;
+      letter-spacing: 1.8px; color: #ffffff;
       background: linear-gradient(135deg, #d8929b 0%, #b76e79 50%, #9c525e 100%);
-      border: 1px solid #f2cfd4;
-      border-radius: 50px;
-      cursor: pointer;
+      border: 1px solid #f2cfd4; border-radius: 50px; cursor: pointer;
       box-shadow: 0 8px 22px rgba(183, 110, 121, 0.4);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-      z-index: 2;
+      transition: transform 0.2s ease; z-index: 2;
     }
-    #btn-start:active {
-      transform: scale(0.95);
-    }
+    #btn-start:active { transform: scale(0.95); }
 
-    /* Botones flotantes (aparecen al terminar el video o al tocar) */
+    /* Botones flotantes */
     #action-panel {
       position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
       width: 90%; display: flex; flex-direction: column; gap: 8px;
@@ -142,20 +103,14 @@
     }
     .btn-rsvp {
       background: linear-gradient(135deg, #c97f89, #9c525e);
-      color: #ffffff;
-      border: 1px solid #f5dce0;
+      color: #ffffff; border: 1px solid #f5dce0;
     }
     .btn-map {
-      background: #ffffff;
-      color: #8c4853;
-      border: 1.5px solid #c97f89;
+      background: #ffffff; color: #8c4853; border: 1.5px solid #c97f89;
     }
     .btn-replay {
-      background: rgba(255, 250, 250, 0.92);
-      color: #8c4853;
-      border: 1px solid #e3b8bf;
-      font-size: 0.76rem;
-      padding: 8px;
+      background: rgba(255, 250, 250, 0.92); color: #8c4853;
+      border: 1px solid #e3b8bf; font-size: 0.76rem; padding: 8px;
     }
   </style>
 </head>
@@ -172,8 +127,11 @@
       <button id="btn-start">ABRIR INVITACIÓN ✨</button>
     </div>
 
-    <!-- Video de invitación -->
-    <video id="inv-video" src="video.mp4" playsinline preload="auto"></video>
+    <!-- Video silenciado para que suene tu pista personalizada -->
+    <video id="inv-video" src="video.mp4" muted playsinline preload="auto"></video>
+
+    <!-- Tu pista de audio -->
+    <audio id="bg-music" src="musica.mp3" preload="auto"></audio>
 
     <!-- Botones de acción -->
     <div id="action-panel">
@@ -189,6 +147,7 @@
     const introOverlay = document.getElementById('intro-overlay');
     const btnStart = document.getElementById('btn-start');
     const video = document.getElementById('inv-video');
+    const music = document.getElementById('bg-music');
     const actionPanel = document.getElementById('action-panel');
     const btnReplay = document.getElementById('btn-replay');
     const btnWa = document.getElementById('btn-wa');
@@ -199,24 +158,40 @@
       `¡Hola! Confirmo mi asistencia a la celebración de los 50 años de Jenny García Vicente el sábado 19 de diciembre.${invitado ? ` (Invitado: ${invitado})` : ''}`
     )}`;
 
+    // Inicia video y pista de audio al mismo tiempo
     btnStart.addEventListener('click', () => {
       introOverlay.style.opacity = '0';
       setTimeout(() => { introOverlay.style.display = 'none'; }, 800);
       video.play();
+      music.play().catch(() => {});
     });
 
+    // Al terminar el video, muestra los botones y baja suavemente el volumen (fade-out)
     video.addEventListener('ended', () => {
       actionPanel.classList.add('visible');
+      const fadeAudio = setInterval(() => {
+        if (music.volume > 0.08) {
+          music.volume = Math.max(0, music.volume - 0.08);
+        } else {
+          music.pause();
+          music.volume = 1;
+          clearInterval(fadeAudio);
+        }
+      }, 150);
     });
 
     video.addEventListener('click', () => {
       actionPanel.classList.toggle('visible');
     });
 
+    // Repetir ambos sincronizados desde el segundo 0
     btnReplay.addEventListener('click', () => {
       actionPanel.classList.remove('visible');
       video.currentTime = 0;
+      music.currentTime = 0;
+      music.volume = 1;
       video.play();
+      music.play().catch(() => {});
     });
   </script>
 </body>
